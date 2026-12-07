@@ -1,0 +1,19 @@
+{
+  "appId": "com.sfedu.chat",
+  "appName": "Chat",
+  "webDir": "www",
+  "server": {
+    "url": "https://sfedu-stud.labs-edu.ru/chat/16wY1hkLmMCLv4Ez",
+    "cleartext": false,
+    "allowNavigation": ["sfedu-stud.labs-edu.ru"]
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#1C64F2"
+    }
+  }
+}
